@@ -1,20 +1,52 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🌐 Portfolio Website
 
-# Run and deploy your AI Studio app
+Welcome to my personal portfolio website!
+This project showcases my skills, projects, and experience as an engineering student and aspiring developer.
 
-This contains everything you need to run your app locally.
+📌 About Me
 
-View your app in AI Studio: https://ai.studio/apps/6c6ca2e4-5116-4c47-a366-a50249a4a9fe
+Hi, I’m M. Bhuvana Vibhavari
 
-## Run Locally
+🎓 Engineering Student (EEE)
+💡 Interested in AI, Machine Learning, and Web Development
+⚙️ Passionate about building real-world tech solutions
+🛠️ Tech Stack
+Frontend: HTML, CSS, JavaScript
+Frameworks/Libraries: (React / Next.js if used)
+Tools: Git, GitHub, VS Code
 
-**Prerequisites:**  Node.js
+✨ Features
+Responsive design (mobile + desktop)
+Projects showcase section
+About me section
+Smooth UI/UX
+
+📂 Project Structure
+portfolio-website/
+│── index.html
+│── style.css
+│── script.js
+│── assets/
+│   ├── images/
+│   └── icons/
+⚙️ Installation & Setup
+
+To run locally:
+
+# Clone the repository
+git clone https://github.com/your-username/portfolio-website.git
+
+# Navigate to the folder
+cd portfolio-website
+
+# Open in browser
+open index.html
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+📄 License
+
+This project is open source and available under the MIT License.
+
+⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
